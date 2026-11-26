@@ -1,0 +1,23 @@
+{
+  "name": "codeuz-edu.github.io",
+  "private": true,
+  "type": "module",
+  "description": "codeuz: the organization's landing page, linking to every course site. In Uzbek.",
+  "author": "Yakhyokhuja Valikhujaev (https://yakhyo.github.io/)",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vitepress dev docs --host 127.0.0.1",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "simple-icons": "^16.38.1",
+    "vitepress": "1.6.4",
+    "vue": "^3.5.13"
+  },
+  "overrides": {
+    "vite": "^6.4.3"
+  }
+}

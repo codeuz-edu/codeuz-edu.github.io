@@ -1,0 +1,47 @@
+/* Colors from the codeuz brand (codeuz-edu/.github brand/brand.json). VitePress puts the `dark`
+   class on <html> (see `appearance` in config.mjs). */
+:root {
+ --bg: #ffffff;
+ --text: #16181d;
+ --text-2: #4b5160;
+ --text-3: #6b7280;
+ --line: #e6e8ec;
+ --accent: #2563eb;
+ color-scheme: light;
+}
+.dark {
+ --bg: #0b0c10;
+ --text: #f4f6fc;
+ --text-2: #a3a9b5;
+ --text-3: #8b91a0;
+ --line: #2c3140;
+ --accent: #80aaff;
+ color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+ margin: 0;
+ background: var(--bg);
+ color: var(--text);
+ font: 16px/1.6 Inter, ui-sans-serif, system-ui, sans-serif;
+ -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, ol, ul { margin: 0; padding: 0; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+::selection { background: color-mix(in srgb, var(--accent) 25%, transparent); }
+
+/* The light/dark switch (theme/Layout.vue): a moon in light mode, a sun in dark mode. */
+.appearance .icon-sun, .dark .appearance .icon-moon { display: none; }
+.dark .appearance .icon-sun { display: block; }
+
+.wrap { width: 100%; max-width: 880px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+@media (max-width: 640px) { .wrap { padding-left: 16px; padding-right: 16px; } }
+
+/* The codeuz logo: the name in a code font with a cursor after it, inside a box. Every length is
+   in em, so the font size alone sets the size. */
+.site-brand { display: inline-flex; align-items: baseline; font: 800 1em/1 'JetBrains Mono', ui-monospace, monospace; letter-spacing: -.04em; border: .09em solid currentColor; border-radius: .2em; padding: .12em .36em .26em .34em; }
+.site-tld { color: var(--accent); }
+.site-cursor { display: inline-block; width: .5em; height: .11em; margin-left: .07em; background: var(--accent); }

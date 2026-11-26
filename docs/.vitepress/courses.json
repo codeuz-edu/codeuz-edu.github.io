@@ -1,0 +1,60 @@
+[
+  {
+    "id": "dasturlas",
+    "title": "Dasturlaş",
+    "en": "Programming",
+    "courses": [
+      {
+        "step": 1,
+        "name": "Python Foundations",
+        "text": "Python noldan: özgaruvçilardan fayllar, klasslar va testlargaça.",
+        "size": "73 dars",
+        "languages": "özbekça, inglizça",
+        "inLanguage": ["uz", "en"],
+        "link": "https://codeuz-edu.github.io/python-tutorials/uz/"
+      },
+      {
+        "step": 2,
+        "name": "Advanced Python",
+        "text": "Dekoratorlar, maʼlumot modeli, asinxron kod, testlaş va SOLID.",
+        "size": "13 dars",
+        "languages": "özbekça, inglizça",
+        "inLanguage": ["uz", "en"],
+        "link": "https://codeuz-edu.github.io/python-advanced/uz/"
+      },
+      {
+        "step": 3,
+        "name": "Maʼlumot tuzilmalari va algoritmlar",
+        "text": "Massivlar, xeş jadvallari, daraxtlar, graflar va saralaş.",
+        "size": "29 dars",
+        "languages": "özbekça, inglizça",
+        "inLanguage": ["uz", "en"],
+        "link": "https://codeuz-edu.github.io/data-structures-and-algorithms/uz/"
+      },
+      {
+        "step": 4,
+        "name": "Algorithms Roadmap",
+        "text": "Mavzular böyiça intervyu masalalari, Python yeçimlari bilan.",
+        "size": "137 masala",
+        "languages": "inglizça",
+        "inLanguage": ["en"],
+        "link": "https://codeuz-edu.github.io/algorithms-roadmap/"
+      }
+    ]
+  },
+  {
+    "id": "fizika",
+    "title": "Fizika",
+    "en": "Physics",
+    "courses": [
+      {
+        "name": "Fizika maydonçasi",
+        "text": "Maktab fizikasi simulyatsiyalarda: qiymatni özgartiring, jismni suring, natijani şu zahoti köring.",
+        "size": "73 simulyatsiya",
+        "languages": "özbekça",
+        "inLanguage": ["uz"],
+        "link": "https://codeuz-edu.github.io/physics-playground/"
+      }
+    ]
+  }
+]

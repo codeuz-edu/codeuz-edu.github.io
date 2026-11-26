@@ -1,0 +1,10 @@
+# Node and VitePress
+node_modules/
+dist/
+docs/.vitepress/cache/
+
+# OS
+.DS_Store
+
+# Local editor and assistant settings
+.claude/
